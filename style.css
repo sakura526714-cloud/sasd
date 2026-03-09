@@ -1,0 +1,15 @@
+.container{
+    max-width: 1400px;
+    margin: 150px auto;
+    box-shadow: 0 0 15px;
+    border-radius: 15px;
+    padding: 20;
+
+    img{
+        width: 50%;
+        border-radius: 22px;
+    }
+}
+body{
+    background-color: black;
+}
